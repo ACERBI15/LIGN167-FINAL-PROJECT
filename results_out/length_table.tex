@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Model & 1-152 & 153-200 & 201-287 & 288-510 & $>$510 \\
+\midrule
+BERT (fine-tuned) & 97.0 & 94.0 & 96.0 & 93.0 & 92.0 \\
+Mistral 7B instruct, 8-shot & 93.0 & 97.0 & 93.0 & 92.0 & 95.0 \\
+Qwen 1.5B base, 4-shot & 96.0 & 93.0 & 97.0 & 93.0 & 84.7 \\
+Pythia 1.4B base, 4-shot & 91.0 & 91.0 & 91.0 & 91.0 & 89.0 \\
+\bottomrule
+\end{tabular}
+\caption{Macro F1 (\%) by review length in BERT tokens (100 reviews per group, so differences under about 5 points are within noise). Reviews over 510 tokens are cut to their first 510.}
+\label{tab:length}
+\end{table}

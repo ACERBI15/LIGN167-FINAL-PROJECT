@@ -1,0 +1,14 @@
+# Raw data and large generated files (see README, "Large files")
+aclImdb/
+aclImdb_v1.tar.gz
+data_out/imdb_meta.csv
+data_out/imdb_text.csv.gz
+bert_out/best_model/
+bert_out/last_checkpoint.pt
+bert_out/preds_test_full.csv
+bert_log.txt
+*.log
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/

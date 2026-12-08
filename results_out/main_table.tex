@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrrr}
+\toprule
+Model & Type & 0-shot & 4-shot & 8-shot \\
+\midrule
+BERT-base (fine-tuned) & -- & \multicolumn{3}{c}{94.4} \\
+\midrule
+Qwen 0.5B & instruct & 89.4 & 88.3 & 83.3 \\
+Qwen 1.5B & base & 90.8 & 92.8 & 91.4 \\
+Qwen 1.5B & instruct & \textbf{92.0} & 92.4 & 91.2 \\
+Pythia 1.4B & base & 85.8 & 90.6 & 89.6 \\
+Mistral 7B & instruct & 91.6 & \textbf{94.0} & \textbf{94.0} \\
+\bottomrule
+\end{tabular}
+\caption{Macro F1 (\%) on the 500-review test sample. BERT is fine-tuned on $\sim$22.6k training reviews; the other models are prompted with 0, 4, or 8 labeled examples (Mistral runs in 4-bit). Best prompted score per column in bold. 95\% confidence intervals are about $\pm$2 points.}
+\label{tab:main}
+\end{table}

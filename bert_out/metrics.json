@@ -1,0 +1,113 @@
+{
+  "args": {
+    "data_dir": "data_out",
+    "out_dir": "bert_out",
+    "model": "bert-base-uncased",
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch_size": 8,
+    "grad_accum": 2,
+    "eval_batch_size": 64,
+    "max_len": 512,
+    "seed": 42,
+    "no_amp": false,
+    "skip_full_test": false,
+    "resume": false,
+    "limit": null,
+    "log_every": 100
+  },
+  "validation": [
+    {
+      "n": 2398,
+      "accuracy": 0.9199,
+      "macro_f1": 0.9198,
+      "epoch": 1,
+      "train_loss": 0.2463
+    },
+    {
+      "n": 2398,
+      "accuracy": 0.9233,
+      "macro_f1": 0.9232,
+      "epoch": 2,
+      "train_loss": 0.1337
+    },
+    {
+      "n": 2398,
+      "accuracy": 0.9337,
+      "macro_f1": 0.9337,
+      "epoch": 3,
+      "train_loss": 0.0652
+    }
+  ],
+  "best_epoch": 3,
+  "device": "cuda",
+  "mixed_precision": "torch.float16",
+  "test_sample": {
+    "overall": {
+      "n": 500,
+      "accuracy": 0.944,
+      "macro_f1": 0.944
+    },
+    "by_length_group": {
+      "1-152": {
+        "n": 100,
+        "accuracy": 0.97,
+        "macro_f1": 0.97
+      },
+      "153-200": {
+        "n": 100,
+        "accuracy": 0.94,
+        "macro_f1": 0.94
+      },
+      "201-287": {
+        "n": 100,
+        "accuracy": 0.96,
+        "macro_f1": 0.9599
+      },
+      "288-510": {
+        "n": 100,
+        "accuracy": 0.93,
+        "macro_f1": 0.93
+      },
+      ">510": {
+        "n": 100,
+        "accuracy": 0.92,
+        "macro_f1": 0.92
+      }
+    }
+  },
+  "test_full": {
+    "overall": {
+      "n": 25000,
+      "accuracy": 0.9388,
+      "macro_f1": 0.9388
+    },
+    "by_length_group": {
+      "1-152": {
+        "n": 5609,
+        "accuracy": 0.9403,
+        "macro_f1": 0.9398
+      },
+      "153-200": {
+        "n": 5539,
+        "accuracy": 0.9491,
+        "macro_f1": 0.9491
+      },
+      "201-287": {
+        "n": 5490,
+        "accuracy": 0.9448,
+        "macro_f1": 0.9448
+      },
+      "288-510": {
+        "n": 5276,
+        "accuracy": 0.9397,
+        "macro_f1": 0.9396
+      },
+      ">510": {
+        "n": 3086,
+        "accuracy": 0.9051,
+        "macro_f1": 0.9049
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "tokenizer": "bert-base-uncased",
+  "max_tokens": 510,
+  "val_frac": 0.1,
+  "length_groups": [
+    {
+      "id": 1,
+      "name": "1-152",
+      "min_tokens": 1,
+      "max_tokens": 152
+    },
+    {
+      "id": 2,
+      "name": "153-200",
+      "min_tokens": 153,
+      "max_tokens": 200
+    },
+    {
+      "id": 3,
+      "name": "201-287",
+      "min_tokens": 201,
+      "max_tokens": 287
+    },
+    {
+      "id": 4,
+      "name": "288-510",
+      "min_tokens": 288,
+      "max_tokens": 510
+    },
+    {
+      "id": 5,
+      "name": ">510",
+      "min_tokens": 511,
+      "max_tokens": null
+    }
+  ],
+  "counts": {
+    "train": 22602,
+    "val": 2398,
+    "test": 25000
+  },
+  "test_sample_size": 500
+}

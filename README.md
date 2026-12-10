@@ -106,6 +106,19 @@ python scripts/plot.py
 Computes accuracy and macro F1 overall and per length group, 95% bootstrap confidence intervals for macro F1
 (1,000 resamples), and exact McNemar tests against BERT. Output: `results_out/`.
 
+## Error Analysis
+
+We conducted a qualitative error analysis comparing
+fine-tuned BERT and 4-shot Mistral-7B-Instruct.
+
+We examined nine misclassified reviews to identify
+common error types, including irony, negation,
+opinion targets, mixed sentiment, and implicit sentiment.
+
+The annotation files are available in `results_out/`.
+The findings are discussed in Section 6 (Error Analysis)
+of the final paper.
+
 ## Where the paper's tables and figures come from
 
 | In the paper | Source |

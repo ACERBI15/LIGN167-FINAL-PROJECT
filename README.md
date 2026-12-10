@@ -128,4 +128,4 @@ Computes accuracy and macro F1 overall and per length group, 95% bootstrap confi
 | Mycroft Xiang | Data pipeline (step 1), BERT fine-tuning (step 2), Methods: data and BERT |
 | Lianshi Deng | Prompting experiments (step 3), Methods: in-context learning and label scoring |
 | Nathaniel Trueba | Scoring and figures (step 4), Results, Discussion |
-| Sarthak Kapoor | Error analysis, limitations, Future Work |
+| Sarthak Kapoor | Error analysis, limitations & Issues, Future Work Research|
